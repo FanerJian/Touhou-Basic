@@ -1,0 +1,58 @@
+name: Rebuild Touhou Basic 3.0
+on:
+  workflow_dispatch:
+    inputs:
+      attach:
+        description: Attach missing checksum-matched files to the v3.0 draft
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-2025
+    timeout-minutes: 50
+    permissions:
+      contents: write
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.0'
+      - run: python release/assemble.py --source-only
+      - run: python -m pip install --only-binary=:all: -r requirements.txt
+      - run: python -u src/build.py --format all
+      - run: python -u release/assemble.py
+      - name: Attach verified files to draft
+        if: inputs.attach
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $expected = (Get-Content -Raw release/v3.0.json | ConvertFrom-Json -AsHashtable).sha256
+          $tag = 'v3.0'
+          $files = Get-ChildItem dist -File | Where-Object { $_.Name -ne 'Touhou-Basic-Plus-v3.0.zip' }
+          foreach ($file in $files) {
+            $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $file.FullName).Hash.ToLowerInvariant()
+            if ($hash -ne $expected[$file.Name]) { throw "Mismatched digest for $file" }
+            $release = gh release view $tag --json isDraft,assets | ConvertFrom-Json
+            if ($LASTEXITCODE -ne 0 -or !$release.isDraft) { throw 'A draft release is required' }
+            $match = $release.assets | Where-Object name -eq $file.Name
+            if ($match) {
+              if ($match.digest -ne "sha256:$hash") { throw "Conflicting asset $file" }
+              continue
+            }
+            gh release upload $tag $file.FullName
+            if ($LASTEXITCODE -ne 0) { throw "Failed to upload $file" }
+          }

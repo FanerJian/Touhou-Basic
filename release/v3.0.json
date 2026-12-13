@@ -1,0 +1,494 @@
+{
+  "Touhou-Basic-Lite-v3.0": {
+    "timestamps": {
+      "0": [
+        2026,
+        12,
+        13,
+        14,
+        46,
+        18
+      ],
+      "1": [
+        2026,
+        12,
+        13,
+        14,
+        46,
+        24
+      ]
+    },
+    "manifest": "5a6071d7bda8e3cb66971447a16e6166e15003915ba51380ce93e7c90ce9f132",
+    "sf2_sha256": "71db210840c213ceb92ccd8aa421454d7e30855b0c748acc60769dc1ba37b820"
+  },
+  "Touhou-Basic-Plus-v3.0": {
+    "timestamps": {
+      "0": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        18
+      ],
+      "75": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        20
+      ],
+      "427": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        22
+      ],
+      "593": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        24
+      ],
+      "712": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        26
+      ],
+      "856": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        28
+      ],
+      "1028": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        30
+      ],
+      "1246": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        32
+      ],
+      "1559": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        34
+      ],
+      "1741": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        36
+      ],
+      "1927": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        38
+      ],
+      "2145": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        40
+      ],
+      "2368": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        42
+      ],
+      "2553": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        44
+      ],
+      "2684": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        46
+      ],
+      "2973": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        48
+      ],
+      "3179": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        50
+      ],
+      "3417": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        52
+      ],
+      "3544": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        54
+      ],
+      "3672": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        56
+      ],
+      "3823": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        58
+      ],
+      "3989": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        0
+      ],
+      "4220": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        2
+      ],
+      "4637": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        4
+      ],
+      "6099": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        6
+      ],
+      "6448": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        8
+      ],
+      "6633": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        10
+      ],
+      "6847": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        12
+      ],
+      "7073": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        14
+      ],
+      "7257": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        16
+      ],
+      "7580": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        18
+      ],
+      "7774": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        20
+      ],
+      "8875": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        22
+      ],
+      "9667": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        24
+      ],
+      "10337": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        26
+      ],
+      "10796": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        28
+      ],
+      "10974": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        30
+      ],
+      "11183": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        32
+      ],
+      "11634": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        34
+      ],
+      "11991": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        36
+      ],
+      "12163": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        38
+      ],
+      "12343": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        40
+      ],
+      "12638": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        42
+      ],
+      "12813": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        44
+      ],
+      "12988": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        46
+      ],
+      "13169": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        48
+      ],
+      "13365": [
+        2026,
+        12,
+        13,
+        14,
+        48,
+        50
+      ]
+    },
+    "manifest": "a33c610fbb1d30202d034609aa517115cdb501150916edea3c9ca8bb013d8617"
+  },
+  "Touhou-Basic-Source-v3.0": {
+    "timestamps": {
+      "0": [
+        2026,
+        12,
+        13,
+        14,
+        46,
+        16
+      ]
+    },
+    "manifest": "2b561dee9c4f53425d5c63d2a8d3fbe5bacbde7ecb84b6cdb5facad2fa76217f"
+  },
+  "contents": {
+    "67-Presets.mid": "binary",
+    "Four-Phrases.mid": "binary",
+    "LICENSE.txt": "LF",
+    "On-the-Way-Home.mid": "binary",
+    "README.md": "CRLF",
+    "requirements.txt": "CRLF",
+    "署名说明.txt": "LF",
+    "音色表.md": "CRLF",
+    "src/acoustic.py": "CRLF",
+    "src/attacks.py": "CRLF",
+    "src/build.py": "LF",
+    "src/colors.py": "LF",
+    "src/extra.py": "LF",
+    "src/pack.py": "CRLF",
+    "src/percussion.py": "CRLF",
+    "src/piano.py": "CRLF",
+    "src/plus.py": "LF",
+    "src/settings.py": "CRLF",
+    "src/speed.py": "LF",
+    "src/sustain.py": "CRLF",
+    "src/synthesis.py": "CRLF",
+    "src/validate.py": "CRLF",
+    "src/variants.py": "LF",
+    "src/voices.py": "CRLF",
+    "Examples/000-000-grand.mid": "binary",
+    "Examples/000-048-strings.mid": "binary",
+    "Examples/000-078-shinobue.mid": "binary",
+    "Examples/128-000-kit.mid": "binary",
+    "Examples/128-016-rockkit.mid": "binary",
+    "Examples/128-025-retrokit.mid": "binary",
+    "Examples/KS-Pianos.mid": "binary",
+    "Examples/KS-Strings.mid": "binary",
+    "Examples/KS-Trumpets.mid": "binary",
+    "Examples/Narrow-strings.mid": "binary",
+    "Examples/Solo-legato.mid": "binary",
+    "Examples/Solo-violin.mid": "binary",
+    "Examples/Trumpet-Crescendo.mid": "binary",
+    "Examples/Trumpet-Diminuendo.mid": "binary",
+    "Examples/Wide-strings.mid": "binary"
+  },
+  "Touhou-Basic-v3.0": {
+    "timestamps": {
+      "0": [
+        2026,
+        12,
+        13,
+        14,
+        46,
+        30
+      ],
+      "1": [
+        2026,
+        12,
+        13,
+        14,
+        47,
+        8
+      ]
+    },
+    "manifest": "20183735ec055bf577f07bed0da2421eb2c66a4a1ae95fc01f788f0155dd1a50",
+    "sf2_sha256": "2e2c9b72e01f4290de6fd95dc23960ad3a0c5bc6e86e65e399fae96c0c368a97"
+  },
+  "sha256": {
+    "67-Presets.mp3": "54be010e784510f86106fe2082ae43c3af6b8ca9e6ca96b54e5f4b65763e89a1",
+    "On-the-Way-Home.mp3": "7a14c8ee545d19ca2f32dae23c8864dc545c432c7149a871f09662b741915c25",
+    "PLUS-JOINED.sha256": "2c34c94758561ad3af90b417f48bbb4c45edad7c805390783f1e5cd6a01083c7",
+    "Plus-Techniques.mp3": "98cfebe881e6ee85e3e5f0de8f7e022b8dd53439bbf6820c6689ebe902f36177",
+    "Touhou-Basic-Lite-v3.0.zip": "d0c5c7eef77ace02b6df8653a5acd9d1bca17c648f85d1f1c180d2adaaa5dba4",
+    "Touhou-Basic-Plus-v3.0.zip.001": "7897fbdd61c9920c984380c4ccc420a79fe6c8f4c8bad92528939170cf229f45",
+    "Touhou-Basic-Plus-v3.0.zip.002": "84e32650e83a329e52f92334d906309f26a063a03a620da343dc3ae1f1cc8ec8",
+    "Touhou-Basic-Plus-v3.0.zip.003": "bdafb8779b36869bb3f1b95a644be43581459effadcfbbba6c7fc548ac64ad81",
+    "Touhou-Basic-Source-v3.0.zip": "0db1eff7e59c94509f5cf3b85fd517335fc54c989a01c910360e2974d41f72b2",
+    "Touhou-Basic-v3.0.zip": "7b11097bd849c8ee9301e632ef1a7719f02d22a4e6ca84abcae58773dd02696f",
+    "Touhou-Basic-Plus-v3.0.zip": "30c7f42ef635fc82d39e83ae3fe7ecf25a87f2c0decf91defc76aae28b712be1"
+  }
+}

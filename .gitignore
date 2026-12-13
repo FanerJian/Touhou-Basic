@@ -12,3 +12,4 @@ render-*/
 *.zip.[0-9][0-9][0-9]
 .DS_Store
 Thumbs.db
+dist/
