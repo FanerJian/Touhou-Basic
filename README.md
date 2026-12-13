@@ -1,73 +1,48 @@
 # Touhou Basic 3.0
 
-FANER · 东方同人编曲音源 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+简体中文 · [English](README_EN.md) · [日本語](README_JP.md)
 
-64 个旋律预设，3 套各 47 键的鼓组。保留 2.0 原有的 48 组 Bank 和程序号。全套使用自主算法合成的 PCM 采样，独立同人制作，无官方合作关系。适合东方风格配乐、钢琴分解和弦、快速管弦乐和合成主奏。音色编号只覆盖选定程序，未提供完整 GM 映射。
+**FANER** 制作的东方同人编曲音源。64 个旋律预设，3 套鼓组，提供单文件 SoundFont 和可切换奏法的 SFZ 版。所有采样均由仓库中的 Python 程序合成。
 
-## 快速使用
+[试听《回家路上》](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/On-the-Way-Home.mp3) · [67 个预设巡听](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/67-Presets.mp3) · [Plus 技法演示](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Plus-Techniques.mp3) · [完整音色表](音色表.md)
 
-| 包 | 载入方法 | 规格 |
+## 下载
+
+只需选择一种版本。三个版本都附带源码、说明和 MIDI 示例。首次使用建议从 Lite 开始。
+
+| 版本 | 下载 | 适合 |
 |---|---|---|
-| Basic | 解压后直接打开 Touhou-Basic-3.sf2 | 5,780 个采样。主采样率 44.1 kHz，钢琴 29.4 kHz，左右辅助声部 22.05 kHz |
-| Lite | 打开 Touhou-Basic-3-Lite.sf2 | 1,582 个采样，22.05 kHz。减少根音和力度层，弦乐群、合唱与小号齐奏使用中央声部 |
-| Plus | 整包解压，保留 SFZ 与 Samples 相对位置，用 sfizz 打开任意 SFZ | 13,417 个 44.1 kHz WAV，103 个入口。建议将样本放在本地固态硬盘 |
-| Source | 按文末命令从源码生成任一版本 | 不含预渲染采样 |
+| Lite · SF2 | [165 MB](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-Lite-v3.0.zip) | 快速试听、低内存设备 |
+| Basic · SF2 | [1.12 GB](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-v3.0.zip) | 多轨 MIDI、完整力度层和独立声场 |
+| Plus · SFZ | [第 1 卷](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-Plus-v3.0.zip.001) · [第 2 卷](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-Plus-v3.0.zip.002) · [第 3 卷](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-Plus-v3.0.zip.003) | 共 2.45 GB，独奏连奏、轮替、踏板与按键切换 |
 
-以上版本分别打包。SF2 适合直接回放多轨 MIDI。建议先听 On-the-Way-Home.mid《回家路上》，或用 67-Presets.mid 每 4 秒试听一种音色。Four-Phrases.mid 依次演奏独奏小号、亮钢琴、慢弦和标准鼓组。
+**Plus 解压方法**　将三个分卷原名保存到同一文件夹，用 7-Zip 打开 `Touhou-Basic-Plus-v3.0.zip.001` 并解压。如果得到一个完整 ZIP，再解压一次。移动音源时请一并保留 `Samples` 目录。
 
-Plus 每个实例演奏一个文件。按音色表分配各轨。同一轨中途更换程序时，可按程序拆轨或用 KS 切换。Examples 下的 MIDI 对应同名 SFZ，通道 1，保留原拍速、重叠音和控制器即可复现。建议先载入 KS-Trumpets.sfz 和对应的示例。不同采样器对切换键、特殊控制器、连奏条件、滤波器和释音处理的支持不同。
+[发行页](https://github.com/FanerJian/Touhou-Basic/releases/tag/v3.0) · [仅下载源码与示例](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/Touhou-Basic-Source-v3.0.zip) · [SHA-256 校验值](https://github.com/FanerJian/Touhou-Basic/releases/download/v3.0/SHA256SUMS.txt)
 
-## 编曲要点
+## 从一段旋律开始
 
-- 钢琴程序号 0 和 1 各有 54 个根音、8 层力度。MIDI 48 至 84 逐键合成，低音最长约 11.7 秒。柔音钢琴 3 适合独奏，复古亮钢琴 2 适合较密的琶音。Plus 主钢琴带双轮替、踏板共鸣及制音器释音，重弹保留前音的释放尾音。
-- 56 是常规独奏。64 保留复古铜管的中频，65 强化高音投射，66 更柔和。63 自带渐强收束。58 为独立声部齐奏。快速乐句可选 60 短奏，或为独奏入口添加 CC20。硬件调制轮先从低值开始，以免和采样内的渐入颤音叠加过深。
-- 48、49、50 分别为快、慢、连奏弦乐，51 是震音，53 是渐强，44 和 45 为断奏和拨奏。完整版的弦乐群、合唱和小号齐奏包含独立合成的中央和左右辅助声部。Plus 的标准编号文件为常规宽度，Wide 和 Narrow 文件分别提供宽、窄布局。
-- 鼓轨用 Bank 128，SF2 通常放在第 10 通道。程序号 0 标准、16 摇滚、25 复古。MIDI 35 至 81。开镲、闭镲与踏镲互斥。反向镲使用 MIDI 60 时，峰值约在触发后 2.2 秒。SF2 缓慢释放，Plus 为独立完整播放。节拍对齐时请预先触发。
+- **SF2**　解压后载入 `.sf2`，打开 [On-the-Way-Home.mid](On-the-Way-Home.mid)。旋律用 Bank 0，鼓组用 Bank 128，通常位于 MIDI 第 10 通道。保留曲中的程序切换。
+- **Plus**　在 sfizz 中载入 `KS-Trumpets.sfz`，播放 [KS-Trumpets.mid](Examples/KS-Trumpets.mid)。每两秒切换一种小号。MIDI 键号 12 至 21 分别触发十种奏法。
+- **选择音色**　[67-Presets.mid](67-Presets.mid) 每四秒切换一个预设。程序号 56 为独奏小号，64 为复古小号，65 为辉煌小号，66 为温暖小号。
 
-## Plus 演奏方式
+[使用手册](GUIDE.md) 包含力度层、控制器、演奏方法与构建说明。音色库保留 2.0 的所有 48 组 Bank 和程序号，只覆盖部分 GM 编号。
 
-103 个入口包含 67 个编号预设、15 个 Solo、16 个宽窄声场变体、3 个切换组合和 2 个动态小号。45 个旋律预设双轮替，鼓组四轮替。编号文件支持和弦。管乐、拨弦、钢琴等连续力度层在分界附近小范围交叉淡化。鼓组按力度选层，轮替改变鼓皮、响弦和击打位置。
+## 从源码生成音源
 
-切换键提前约 50 毫秒发送，随后松开。MIDI 键号以数字为准。切换组合默认键为 12。
+在 Python 3.12 环境中执行以下命令。只使用成品无需安装 Python。
 
-| 文件 | 从 12 开始，逐个半音递增 |
-|---|---|
-| KS-Trumpets | 独奏、强奏、抒情、齐奏、短奏、连奏、复古、辉煌、温暖、渐强收束 |
-| KS-Strings | 快弦、慢弦、连奏、断奏、拨奏、震音、渐强 |
-| KS-Pianos | 三角、亮钢琴、复古亮钢琴、柔音钢琴 |
-
-Solo 入口适合单旋律。重叠 25 至 60 毫秒可省略完整起音，切换到交叠释放和乐器专用的连奏包络。采样根音覆盖区内，上下行各 1 至 12 个半音会叠加按音程合成的换音声，超过八度时保留连奏包络。KS-Trumpets 的 17 也使用这套触发。Trumpet-Crescendo 和 Trumpet-Diminuendo 分别为弱起渐强和强起渐弱。
-
-| 控制器 | 用法 |
-|---|---|
-| CC1 | 独奏管弦乐颤音深度，建议从 0 至 24 尝试 |
-| CC2 | 管乐气息、亮度与增益。初值 75 |
-| CC4 | MIDI 46 的踩镲开度。0 至 35 全开，36 至 81 半开，82 至 127 近闭 |
-| CC7 / CC11 | 通道音量与表情，使用播放器的 MIDI 音量映射 |
-| CC20 | 速度响应。越高越快进入音头或连奏主体，可由附带 speed.py 根据相邻起音间隔生成 |
-| CC64 | 保持、分级踏板共鸣和钢琴释放。建议比较 0、51、127。踏板值在按键前写入 |
-| CC65 | Solo 重叠音的滑音方式。0 至 63 短换音，64 至 127 加长滑音 |
-| CC71 / CC74 | 滤波器共振和明暗。初值分别为 0、82 |
-| CC91 | 控制合成房间反射尾音，默认 0。鼓类随击打触发，旋律声部主要在释音时触发 |
-
-Plus 的踏板和音程过渡采用合成近似。CC91 使用各音色的卷积反射采样，空间长度固定。选用外部混响时可把 CC91 设为 0。SF2 的 MIDI 响应由宿主及播放器决定，未内置 Plus 的控制逻辑。力度、音区和轮替数见[音色表](音色表.md)。
-
-## 构建或修改
-
-只使用成品时无需安装 Python。测试环境为 Windows、Python 3.12，建议在空目录预留 16 GB 临时空间。生成所有版本时用以下命令。
-
-```text
+```sh
 python -m pip install -r requirements.txt
 python -B src/build.py --format all
 ```
 
-可将 all 换成 full、lite 或 plus。默认输出到 rebuilt。指定 --output 可更换路径，--threads 2 可降低并行工作量。已有同名输出时命令会停止。合成参数在 src/settings.py，各乐器在 src 下独立划分。pack.py 写入 SoundFont，plus.py 和 extra.py 生成增强版映射和额外演奏采样，validate.py 检查音区与循环。采样使用固定随机种子，其他平台或数值库版本可能产生浮点差异。
+输出目录为 `rebuilt`。单独构建时可把 `all` 换为 `full`、`lite` 或 `plus`。使用 `--output` 另选空目录。
 
-可选的速度处理脚本依赖 mido 1.3.3。对 MIDI 文件执行以下命令，会在旁边生成同名加 -speed 的副本，已有文件不会覆盖。示例 MIDI 已写入 CC20，无需再次处理。
+## 署名
 
-```text
-python -m pip install mido==1.3.3
-python -B src/speed.py song.mid
-```
+Touhou Basic 3.0 · FANER · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-作者与许可见[署名说明](署名说明.txt)和 [LICENSE.txt](LICENSE.txt)。
+音源、合成采样、源码、说明与随附的原创 MIDI 采用同一许可。修改后请注明改动。独立同人项目，与东方 Project 官方无隶属关系。未使用官方录音或商业音源采样。
+
+[署名示例](署名说明.txt) · [许可全文](LICENSE.txt)
