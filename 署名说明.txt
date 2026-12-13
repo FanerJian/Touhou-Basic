@@ -1,0 +1,15 @@
+Touhou Basic 3.0 / Touhou Basic Lite 3.0 / Touhou Basic Plus 3.0
+作者　FANER
+许可　知识共享署名 4.0 国际（CC BY 4.0）
+https://creativecommons.org/licenses/by/4.0/
+
+本包内音源、合成采样、程序源码、说明文件和随附原创 MIDI 采用以上许可。独立同人项目，未使用官方录音或商业音源采样。包外音乐和原作旋律不在此声明范围内。第三方播放器和依赖由各自权利人授权，未打包分发。
+
+可按所用版本选用署名，修改后请标明所做修改，并保留已有的署名、许可和来源信息。
+
+音源《Touhou Basic 3.0》 · FANER · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+音源《Touhou Basic Lite 3.0》 · FANER · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+音源《Touhou Basic Plus 3.0》 · FANER · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+示范曲《回家路上》 · FANER · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+
+协议全文见 LICENSE.txt。
